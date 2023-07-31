@@ -9,3 +9,4 @@
 |JWT_SECRET|******|a kind of password|
 |CRYPTO_KEY|******|a kind of password|
 |MYSQL_PASSWORD|******|the password that this new mysql will have|
+|LOG_LEVEL|info|api log level|
