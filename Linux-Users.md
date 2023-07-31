@@ -1,0 +1,22 @@
+Here are the steps if you are a linux GOD!
+
+## Pre-requisites
+
+- docker
+- docker compose
+
+## Steps
+
+- Clone this url : https://github.com/usil/eventhos.git  
+- Open this folder with your favorite shell
+- Start the docker engine
+- Run one of the modes 
+  - For first time only for demo: https://github.com/usil/eventhos#usage-get-last-stable-version-default-secrets
+  - For first time but like a pro: https://github.com/usil/eventhos#usage-get-last-stable-version-custom-secrets
+  - To update the artifacts except the database: https://github.com/usil/eventhos#usage-get-last-stable-version-custom-secrets
+  - For integration tests: https://github.com/usil/eventhos#usage-integration-test
+- A minimal shell wizard will ask you for some variables. Check [this](https://github.com/usil/eventhos/wiki/Variables#minimal-required-variables) to set the right values
+- If you don't have a valid smtp server, just press enter if the variable name starts with **SMTP**
+- If no errors, you should have all the artifacts ready to use
+- Get the admin credentials https://github.com/usil/eventhos#admin-credentials
+- Go to login https://github.com/usil/eventhos#home-page
