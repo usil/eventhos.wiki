@@ -14,6 +14,7 @@ Notes:
 
 - Take note to the + and -
 - For some reason in this [mysql2](https://www.npmjs.com/package/mysql2) nodejs driver , if you desire -5 you must set +5
+- If the database date at query level is the same of your country target , set `DATA_BASE_TIMEZONE: "+00:00"`
 
 References:
 
