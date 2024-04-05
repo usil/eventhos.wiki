@@ -1,3 +1,12 @@
+## Icon
+
+![image](https://github.com/usil/eventhos/assets/3322836/1febc9d6-604b-41ca-8ed7-4d0a6e99240a)
+
+## Logo v1
+
+![image](https://github.com/usil/eventhos/assets/3322836/facc45f4-955a-4747-b87a-cc96f0d0e924)
+
+
 ## Simple Diagram
 
 ![image](https://github.com/usil/eventhos/assets/3322836/2fafd3ab-5ad0-4cd8-a413-78caa15069a2)
