@@ -24,3 +24,9 @@ eventhos  --> target_2
 eventhos  --> target_3
 @enduml
 ```
+
+## video demo
+
+
+https://github.com/usil/eventhos/assets/3322836/ae8cc37a-b2d5-4a65-ad1f-d853271ed2aa
+
